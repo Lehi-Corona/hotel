@@ -1,0 +1,21 @@
+.brandKicker {
+    display: block;
+}
+
+.hero {
+    padding: 1.5rem 0 2.25rem;
+}
+
+.hotelCard {
+    grid-template-columns: minmax(14rem, 19rem) 1fr;
+}
+
+.hotelCard__image {
+    height: 100%;
+    min-height: 11.75rem;
+    aspect-ratio: auto;
+}
+
+.hotelCard__content {
+    padding: 0.9rem 1rem;
+}

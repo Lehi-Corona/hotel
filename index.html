@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+	<meta charset="utf-8">
+	<title>Summit Stay Hotels</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="icon" type="image/svg+xml" href="images/logo-hotel-1x.svg">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+	<div id="headerWrapper">
+		<header>
+			<a class="brand" href="#" aria-label="Summit Stay Hotels home">
+				<img
+					src="images/logo-hotel-1x.svg"
+					srcset="images/logo-hotel-1x.svg 1x, images/logo-hotel-2x.svg 2x, images/logo-hotel-3x.svg 3x"
+					alt="Summit Stay Hotels logo"
+					width="60"
+					height="60">
+				<div class="brandCopy">
+					<p class="brandKicker">Refined stays in memorable places</p>
+					<span>Summit Stay Hotels</span>
+				</div>
+			</a>
+			<button id="navToggle" type="button" aria-expanded="false" aria-controls="primaryNav">
+				Menu
+			</button>
+		</header>
+	</div>
+
+	<div id="navWrapper">
+		<nav id="primaryNav" aria-label="Primary">
+			<ul>
+				<li class="active"><a href="#">Our Hotels</a></li>
+				<li><a href="#">Amenities</a></li>
+				<li><a href="#">Dining</a></li>
+				<li><a href="#">Book Now</a></li>
+			</ul>
+		</nav>
+	</div>
+
+	<div id="mainWrapper">
+		<main>
+			<section class="hero">
+				<p class="eyebrow">Stay Collection</p>
+				<h1>Find a hotel that feels tailored to the trip.</h1>
+				<p>
+					Explore a curated set of boutique and luxury properties with distinctive neighborhoods,
+					elevated service, and quick booking details for every location.
+				</p>
+			</section>
+
+			<section id="hotelCards" class="hotelGrid" aria-live="polite"></section>
+		</main>
+	</div>
+
+	<div id="footerWrapper">
+		<footer>
+			<p>&copy; <span id="currentYear"></span> &bull; Lehi Corona</p>
+		</footer>
+	</div>
+</body>
+<script type="module" src="js/scripts.js"></script>
+</html>

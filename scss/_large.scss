@@ -1,0 +1,42 @@
+#navToggle {
+    display: none;
+}
+
+#navWrapper {
+    position: static;
+    opacity: 1;
+    pointer-events: auto;
+    background: transparent;
+}
+
+nav {
+    position: static;
+    width: auto;
+    height: auto;
+    background: transparent;
+    padding: 0;
+    transform: none;
+}
+
+nav ul {
+    grid-auto-flow: column;
+    justify-content: end;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+nav a {
+    background: transparent;
+    color: $primaryColor;
+    padding: 0.7rem 1rem;
+    font-size: 0.98rem;
+}
+
+nav li.active a {
+    background: rgba(211, 47, 47, 0.08);
+    color: $primaryColor;
+}
+
+.hotelGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
